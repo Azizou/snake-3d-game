@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gsnake-3d-pwa-v1';
+const CACHE_NAME = 'gsnake-3d-pwa-v2';
 const APP_SHELL = [
   './',
   './index.html',
